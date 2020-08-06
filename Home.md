@@ -1,0 +1,3 @@
+基于winform,使用dotnetbar,封装Component,BaseForm窗体所有的窗体都继承,业务列表数据展示窗体继承ListBaseForm,ListBaseForm继承自CommonBaseForm主要处理弹窗 业务编辑窗体继承EditBaseForm,用于业务窗体实现各自业务 业务展示窗体代码代台代码 1.须重写EditBaseForm属性,指定对应编辑的窗体 2.须重写BindGridEntity属性,指定要绑定的数据对象 3.须重写BindGridEntity方法,绑数据
+
+编辑窗体代码代台代码 1.须重写EntityType属性,指定窗体要绑定的源数据对象,自动递归窗体控件的Name,注意命规则 2.若新建编辑时,有下拉框,等数据源要绑定时,重写BindOtherData,绑定所控件所需要的源数据 3.须重写OnSave方法,提交数据,基类中的OnSave提交会自动调OnSaveBefor验证,验证成之后,操作业务. 利于是开发人员只测重于业务点,实际业务
